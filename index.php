@@ -1,4 +1,5 @@
 <?php
+
 <!DOCTYPE html>
 <html>
   <head>
@@ -47,28 +48,30 @@
 	  <a href="#" class="w3-bar-item w3-button">Daily Decree</a>
 	</nav>
 	
-	<!-- Navbar 
+	<!-- Navbar -->
 	<div class="w3-top">
 	 <div class="w3-bar w3-theme-d2 w3-left-align">
 	  <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-hover-white w3-theme-d2" href="javascript:void(0);" onclick="openNav()"><i class="fa fa-bars"></i></a>
 	  <a href="#" class="w3-bar-item w3-button w3-teal"><i class="fa fa-home w3-margin-right"></i>Logo</a>
-	  <a href="#team" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Team</a>
+	  <a href="#ministry" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Ministry</a>
 	  <a href="#work" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Work</a>
 	  <a href="#contact" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Contact</a>
-	    <div class="w3-dropdown-hover w3-hide-small">
+	  <button class="w3-bar-item w3-button w3-hide-small w3-right w3-hover-red">Donate</button>  
+        <!--<div class="w3-dropdown-hover w3-hide-small">
 	    <button class="w3-button" title="Notifications">Dropdown <i class="fa fa-caret-down"></i></button>     
 	    <div class="w3-dropdown-content w3-card-4 w3-bar-block">
 	      <a href="#" class="w3-bar-item w3-button">Link</a>
 	      <a href="#" class="w3-bar-item w3-button">Link</a>
 	      <a href="#" class="w3-bar-item w3-button">Link</a>
-	    </div>
+	    </div>-->
 	  </div>
-	  <a href="#" class="w3-bar-item w3-button w3-hide-small w3-right w3-hover-teal" title="Search"><i class="fa fa-search"></i></a>
-	 </div>-->
+	  <!--<a href="#" class="w3-bar-item w3-button w3-hide-small w3-right w3-hover-teal" title="Search"><i class="fa fa-search"></i></a> -->
+	 	
+     </div>
 	
 	  <!-- Navbar on small screens -->
 	  <div id="navDemo" class="w3-bar-block w3-theme-d2 w3-hide w3-hide-large w3-hide-medium">
-	    <a href="#team" class="w3-bar-item w3-button">Team</a>
+	    <a href="#ministry" class="w3-bar-item w3-button">Ministry</a>
 	    <a href="#work" class="w3-bar-item w3-button">Work</a>
 	    <a href="#contact" class="w3-bar-item w3-button">Contact</a>
 	    <a href="#" class="w3-bar-item w3-button">Search</a>
@@ -78,9 +81,6 @@
 	<!-- Image Header -->
 	<div class="w3-display-container w3-animate-opacity">
 	  <img src="/w3images/sailboat.jpg" alt="boat" style="width:100%;min-height:350px;max-height:600px;">
-	  <div class="w3-container w3-display-bottomleft w3-margin-bottom">  
-	    <button onclick="document.getElementById('id01').style.display='block'" class="w3-button w3-xlarge w3-theme w3-hover-teal" title="Go To W3.CSS">LEARN W3.CSS</button>
-	  </div>
 	</div>
 	
 	<!-- Modal -->
@@ -102,16 +102,16 @@
 	</div>
 	
 	<!-- Team Container -->
-	<div class="w3-container w3-padding-64 w3-center" id="team">
-	<h2>OUR TEAM</h2>
-	<p>Meet the team - our office rats:</p>
+	<div class="w3-container w3-padding-64 w3-center" id="ministry">
+	<!-- <h2>OUR TEAM</h2>
+	<p>Meet the team - our office rats:</p> -->
 	
 	<div class="w3-row"><br>
 	
 	<div class="w3-quarter">
 	  <img src="/w3images/avatar.jpg" alt="Boss" style="width:45%" class="w3-circle w3-hover-opacity">
-	  <h3>Johnny Walker</h3>
-	  <p>Web Designer</p>
+	  <h3>Oaks of Righteousness</h3>
+	  <p align="center" style="width:150px; margin-left:75px">One one ministry counseling One one ministry counseling One one ministry counseling</p>
 	</div>
 	
 	<div class="w3-quarter">
