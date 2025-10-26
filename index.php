@@ -1,7 +1,6 @@
 <?php
 <!-- https://www.w3schools.com/w3css/tryit.asp?filename=tryw3css_templates_website&stacked=h -->
 
-
 <!DOCTYPE html>
 <html>
   <head>
