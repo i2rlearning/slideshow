@@ -1,6 +1,7 @@
 <?php
 <!-- https://www.w3schools.com/w3css/tryit.asp?filename=tryw3css_templates_website&stacked=h -->
 
+
 <!DOCTYPE html>
 <html>
   <head>
@@ -10,27 +11,8 @@
 	  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
 	  <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-black.css">
 	  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+      <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
   </head>
-
-  <!-- *************** Embed video callig into website (https://jaas.8x8.vc/#/sample)  ***************  
-    <head>
-        <script src='https://8x8.vc/vpaas-magic-cookie-0de268d3eb6d4ab596dcb6bc02582a82/external_api.js' async></script>
-        <style>html, body, #jaas-container { height: 100%; }</style>
-        <script type="text/javascript">
-          window.onload = () => {
-            const api = new JitsiMeetExternalAPI("8x8.vc", {
-              roomName: "vpaas-magic-cookie-0de268d3eb6d4ab596dcb6bc02582a82/SampleAppGreatBroadcastersOrderAbove",
-              parentNode: document.querySelector('#jaas-container'),
-							// Make sure to include a JWT if you intend to record,
-							// make outbound calls or use any other premium features!
-							// jwt: "eyJraWQiOiJ2cGFhcy1tYWdpYy1jb29raWUtMGRlMjY4ZDNlYjZkNGFiNTk2ZGNiNmJjMDI1ODJhODIvMGVmY2YyLVNBTVBMRV9BUFAiLCJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJqaXRzaSIsImlzcyI6ImNoYXQiLCJpYXQiOjE3NjExMzE4MjcsImV4cCI6MTc2MTEzOTAyNywibmJmIjoxNzYxMTMxODIyLCJzdWIiOiJ2cGFhcy1tYWdpYy1jb29raWUtMGRlMjY4ZDNlYjZkNGFiNTk2ZGNiNmJjMDI1ODJhODIiLCJjb250ZXh0Ijp7ImZlYXR1cmVzIjp7ImxpdmVzdHJlYW1pbmciOmZhbHNlLCJmaWxlLXVwbG9hZCI6ZmFsc2UsIm91dGJvdW5kLWNhbGwiOmZhbHNlLCJzaXAtb3V0Ym91bmQtY2FsbCI6ZmFsc2UsInRyYW5zY3JpcHRpb24iOmZhbHNlLCJsaXN0LXZpc2l0b3JzIjpmYWxzZSwicmVjb3JkaW5nIjpmYWxzZSwiZmxpcCI6ZmFsc2V9LCJ1c2VyIjp7ImhpZGRlbi1mcm9tLXJlY29yZGVyIjpmYWxzZSwibW9kZXJhdG9yIjp0cnVlLCJuYW1lIjoiVGVzdCBVc2VyIiwiaWQiOiJnb29nbGUtb2F1dGgyfDEwMDU3NTQ3MTQ2OTAyNjM3MzUzMiIsImF2YXRhciI6IiIsImVtYWlsIjoidGVzdC51c2VyQGNvbXBhbnkuY29tIn19LCJyb29tIjoiKiJ9.DbwxYPSE650v_CYr0krV22milvGxExVWIRTTIQOvL2rXZ3Cpa5euvj2xsjWfOoHVBRBCIoaq7JcEx51ZxzNnZ_4LcNCNWgBQ3tGVSSbiQsIGkEyAWUT6gOv5tCeAudZG8-jPi2opoqDwxwtpDeTxvdNuBIFy8ev2jpwSWQeH7nD85eVx3GQe9TqizXbZRH3ZR8_bod62cHI4SV506VYfrG_EkNrYd9DPj7p3Hc9dYsOS1QN9j-0v_Idzy6fj09nq6uhJh4cbOisCKljVv46U9r6wsgg17BBY1nCcq3eLG2n5CVBYWhcwQhWgHaf2IIfu5J4S8DWLuTOuFuzaYGbMVA"
-            });
-          }
-        </script>
-      </head>
-      <body><div id="jaas-container" /></body>
-  -->
-
   
 	<body id="myPage">
 
@@ -214,7 +196,8 @@
 	      </div>
 	      <div class="w3-section">      
 	        <label>Email:</label>
-	        <input class="w3-input" type="text" name="Email" required>
+            <input type="text" name="Email" id="emailInput" class="w3-input" required title="Enter a valid email address">
+          <span id="emailError" style="color:red; display:none;">Invalid email format</span>
 	      </div>
 	      <div class="w3-section">      
 	        <label>Subject:</label>
@@ -230,6 +213,7 @@
 	        <label>Message:</label>
 	        <input class="w3-input" type="text" name="Message" id="messageTextarea">
 	      </div>  
+          <div class="h-captcha" data-sitekey="58c4773c-0a5c-4e7c-9cca-7e92b1e07a6e"></div>
 	      <button type="submit" class="w3-button w3-right w3-theme">Send</button>
 	      </form>
 	    </div>
@@ -296,6 +280,31 @@
 
           // Checks on page load in case the form is pre-filled or cached
           toggleMessageRequirement();
+          
+          
+        // *************** Checks email field for validity        
+        const emailInput = document.getElementById('emailInput');
+        const emailError = document.getElementById('emailError');
+        const form = document.querySelector('form');
+        const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+        emailInput.addEventListener('blur', function() {
+          if (emailInput.value.trim() !== '' && !emailRegex.test(emailInput.value)) {
+            emailError.style.display = 'inline';
+            emailInput.classList.add('w3-border-red');
+          } else {
+            emailError.style.display = 'none';
+            emailInput.classList.remove('w3-border-red');
+          }
+        });
+
+        form.addEventListener('submit', function(e) {
+          if (!emailRegex.test(emailInput.value)) {
+            e.preventDefault(); // stop form submission
+            emailError.style.display = 'inline';
+            emailInput.classList.add('w3-border-red');
+          }
+        });         
         </script>
 	</body>
 </html>
