@@ -1,5 +1,6 @@
 <?php
 <!-- https://www.w3schools.com/w3css/tryit.asp?filename=tryw3css_templates_website&stacked=h -->
+
 <!DOCTYPE html>
 <html>
   <head>
@@ -111,7 +112,7 @@
 	<div class="w3-quarter">
 	  <img src="/w3images/avatar.jpg" alt="Boss" style="width:45%" class="w3-circle w3-hover-opacity">
 	  <h3>Oaks of Righteousness</h3>
-	  <p align="center" style="width:150px; margin-left:75px">One one ministry counseling One one ministry counseling One one ministry counseling</p>
+	  <p align="center" style="width:150px; margin-left:35px;">One one ministry counseling with a live person and not some AI robot</p>
 	</div>
 	
 	<div class="w3-quarter">
@@ -220,9 +221,9 @@
               <select name="Subject" required style="width: 100%; box-sizing: border-box; background-color: #eeeeee;" id="subjectSelect">
               	<option value="" disabled selected>Make a Selection</option>
                 <option value="Prayer Request<">Prayer Request</option>
-                <option value="Come and speak">Come and speak</option>
-                <option value="I need Ministry Counseling">I need Ministry Counseling</option>
-                <option value="Other">Other (Please describe below)</option>
+                <option value="Come and Speak">Come and Speak</option>
+                <option value="Ministry Counseling">I would like Ministry Counseling</option>
+                <option value="Other">Other (Describe below)</option>
               </select>
 	      </div>          
 	      <div class="w3-section">      
@@ -274,17 +275,15 @@
 		// *************** Checks for mandatory selection when user chooses "Other" in contact us section
           const subjectDropdown = document.getElementById('subjectSelect');
           const messageInput = document.getElementById('messageTextarea'); // Renamed variable for clarity
-
-          // 2. Define the value that triggers the requirement
           const triggerValue = "Other"; // *** THIS MUST MATCH THE OPTION'S VALUE EXACTLY ***
 
-          // 3. Define a function to run on change
+          // Define a function to run on change
           function toggleMessageRequirement() {
               // Check if the currently selected value is the trigger value
               if (subjectDropdown.value === triggerValue) {
                   // If it is, make the message mandatory
                   messageInput.setAttribute('required', 'required');
-                  messageInput.placeholder = "This field is mandatory";
+                  messageInput.placeholder = "This field is required";
               } else {
                   // Otherwise, remove the mandatory requirement
                   messageInput.removeAttribute('required');
@@ -292,10 +291,10 @@
               }
           }
 
-          // 4. Add the event listener to detect when the dropdown selection changes
+          // Detect when the dropdown selection changes
           subjectDropdown.addEventListener('change', toggleMessageRequirement);
 
-          // OPTIONAL: Run the check on page load in case the form is pre-filled or cached
+          // Checks on page load in case the form is pre-filled or cached
           toggleMessageRequirement();
         </script>
 	</body>
