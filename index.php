@@ -219,6 +219,21 @@
 	    </div>
 	  </div>
 	</div>
+  
+	<!-- Newsletter signup -->
+    <form action="https://branchofisrael.us2.list-manage.com/subscribe/post" method="POST">
+      <input type="hidden" name="u" value="a470704f567e4578282ec164c">
+      <input type="hidden" name="id" value="593fb32e3c">
+
+      <div class="field-group">
+        <label for="MERGE0">Email Address <span style="color: #cc6600;">*</span></label>
+        <input type="email" autocapitalize="off" autocorrect="off" name="MERGE0" id="MERGE0" size="25" value="" required>
+      </div>
+
+      <div class="submit_container">
+        <input type="submit" name="submit" value="Subscribe">
+      </div>
+    </form>    
 
 	<!-- Footer -->
 	<footer class="w3-container w3-padding-32 w3-theme-d1 w3-center">
@@ -256,7 +271,7 @@
 		}
 
 
-		// *************** Checks for mandatory selection when user chooses "Other" in contact us section
+		// *************** Checks when user selects "Other" in contact us section
           const subjectDropdown = document.getElementById('subjectSelect');
           const messageInput = document.getElementById('messageTextarea'); // Renamed variable for clarity
           const triggerValue = "Other"; // *** THIS MUST MATCH THE OPTION'S VALUE EXACTLY ***
