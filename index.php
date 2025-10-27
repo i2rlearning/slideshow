@@ -38,7 +38,7 @@
 	  <a href="#ministry" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Ministry</a>
 	  <a href="#work" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Work</a>
 	  <a href="#contact" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Contact</a>
-	  <button class="w3-bar-item w3-button w3-hide-small w3-right w3-hover-red">Donate</button>  
+	  <a href="https://www.paypal.com/donate/?business=B3BWAZD429VDY&no_recurring=0&currency_code=USD" class="w3-bar-item w3-button w3-hide-small w3-right w3-hover-red">Donate</a>  
         <!--<div class="w3-dropdown-hover w3-hide-small">
 	    <button class="w3-button" title="Notifications">Dropdown <i class="fa fa-caret-down"></i></button>     
 	    <div class="w3-dropdown-content w3-card-4 w3-bar-block">
