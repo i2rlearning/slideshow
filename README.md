@@ -31,4 +31,5 @@ A full slider program with background music:
                 <option value="shofars and trumpets">Shofars and Silver Trumpets</option>
                 <option value="unusual">Unusual</option>                    
             </select>
-        </div> 
+        </div>
+  - Live version:  https://www.feedmysheepjerusalem.com/image-slider/
