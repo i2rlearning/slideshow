@@ -9,3 +9,25 @@ A full slider program with background music:
   - Formats: jpg, jpeg, png, gif
   - Remembers all settings once set
   - Button for user to save any of the pictures - opens in a tab then save it from there based on your browser
+  - Categories must be created in root folder as:
+      - images
+          - Category A
+          - Categpry B...
+      All category folders should match what you want them to be as shown below from index.html:
+      <div class="category-wrapper">
+            <span class="category-label">Category:</span>
+            <select id="category-select">
+                <option value="butterflies" selected>Butterflies</option>
+                <option value="birds">Birds</option>
+                <option value="flowers">Flowers</option>
+                <option value="holiness_glory_everlasting">Holiness-Glory-Everlasting</option>
+                <option value="Jerusalem">Jerusalem</option>            
+                <option value="lions">Lions</option>
+                <option value="miracle-photos">Miracle Photos</option>
+                <option value="people">People</option>
+                <option value="scenic">Scenic</option>
+                <option value="sheep">Sheep and Other Animals</option>
+                <option value="shofars and trumpets">Shofars and Silver Trumpets</option>
+                <option value="unusual">Unusual</option>                    
+            </select>
+        </div> 
