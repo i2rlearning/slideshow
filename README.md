@@ -9,11 +9,12 @@ A full slider program with background music:
   - Formats: jpg, jpeg, png, gif
   - Remembers all settings once set
   - Button for user to save any of the pictures - opens in a tab then save it from there based on your browser
-  - Categories must be created in root folder as:
+  - Folders: api, css, js, images, images/<category names>
+  - Folders :
       - images
           - Category A
           - Categpry B...
-      All category folders should match what you want them to be as shown below from index.html:
+      All category folders should match the code in index.html:
       <div class="category-wrapper">
             <span class="category-label">Category:</span>
             <select id="category-select">
