@@ -9,7 +9,7 @@ A full slider program with background music:
   - Formats: jpg, jpeg, png, gif
   - Remembers all settings once set
   - Button for user to save any of the pictures - opens in a tab then save it from there based on your browser
-  - Folders: api, css, js, images, images/<category names>
+  - Folders: api, css, js, images, images/<categories>
   - Folders :
       - images
           - Category A
