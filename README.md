@@ -6,6 +6,6 @@ A full slider program with background music:
   - Items display for 10sec (at this time it is hard-coded) - maybe in a future release I could allow the user to change
   - User may view previous/next slide
   - Both the slides and the music can be set to auto-play continuously
-  - Formats: png and jpg
+  - Formats: jpg, jpeg, png, gif
   - Remembers all settings once set
   - Button for user to save any of the pictures - opens in a tab then save it from there based on your browser
